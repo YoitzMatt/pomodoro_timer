@@ -8,7 +8,7 @@ import sys
 import tkinter as tk
 from tkinter import ttk
 
-
+"""TODO: Play a different sound when timer ends."""
 def beep() -> None:
     """Play a short notification sound when available."""
     if sys.platform == "darwin":
